@@ -26,16 +26,13 @@ environment.systemPackages = with pkgs; [
 	hyprlock
 	hyprcursor
 	bibata-cursors
-	foot
 	brightnessctl
-	pavucontrol
-	kdePackages.bluedevil
 	waybar
 	mako
-	kdePackages.dolphin
 	wl-clipboard
 	grim
 	xdg-desktop-portal-hyprland
+	foot
 	];
 
 }
