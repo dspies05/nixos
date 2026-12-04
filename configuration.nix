@@ -8,9 +8,9 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      ./modules/hyprland.nix
-      ./modules/qt.nix
-      ./modules/terminal.nix
+      ./desktop/hyprland.nix
+      ./desktop/qt.nix
+      ./desktop/terminal.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
@@ -80,7 +80,7 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
-     vis # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
+     vis
      wget
      git
      

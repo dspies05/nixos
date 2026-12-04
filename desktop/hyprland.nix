@@ -8,6 +8,7 @@ programs.xwayland = {
 programs.hyprland = {
 	enable = true;
 };
+services.hyprpolkiagent.enable = true;
 
 environment.systemPackages = with pkgs; [
 	hyprshutdown
@@ -15,6 +16,7 @@ environment.systemPackages = with pkgs; [
 	hyprlauncher
 	hyprpolkitagent
 	hyprlock
+	hyprcursor
 	brightnessctl
 	pavucontrol
 	waybar
