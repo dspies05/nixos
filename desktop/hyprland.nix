@@ -16,6 +16,8 @@ programs.waybar = {
 
 security.polkit.enable = true;
 
+hardware.bluetooth.enable = true;
+
 environment.systemPackages = with pkgs; [
 	hyprshutdown
 	hyprpaper
@@ -23,8 +25,10 @@ environment.systemPackages = with pkgs; [
 	hyprpolkitagent
 	hyprlock
 	hyprcursor
+	bibata-cursors
 	brightnessctl
 	pavucontrol
+	kdePackages.bluedevil
 	waybar
 	mako
 	kdePackages.dolphin
