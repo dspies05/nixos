@@ -14,8 +14,12 @@ environment.systemPackages = with pkgs; [
 	hyprpaper
 	hyprlauncher
 	hyprpolkitagent
+	hyprlock
+	brightnessctl
+	pavucontrol
 	waybar
 	mako
+	kdePackages.dolphin
 	wl-clipboard
 	grim
 	# xdg-desktop-portal-hyprland
