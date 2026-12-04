@@ -8,6 +8,9 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      ./modules/hyprland.nix
+      ./modules/qt.nix
+      ./modules/terminal.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
@@ -33,6 +36,11 @@
      keyMap = "de";
   #  useXkbConfig = true; # use xkb.options in tty.
    };
+
+   fonts.packages = with pkgs; [
+	font-awesome
+	nerd-fonts.jetbrains-mono
+	];
 
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
