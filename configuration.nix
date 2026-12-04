@@ -84,7 +84,15 @@
      vis
      wget
      git
-     tmux   
+     tmux
+     man-pages
+     man-pages-posix
+     gcc
+     gnumake
+     pkg-config
+     bison
+     flex
+     bear
    ];
 
   # Some programs need SUID wrappers, can be configured further or are
