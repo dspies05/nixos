@@ -10,9 +10,10 @@
       ./hardware-configuration.nix
       ./desktop/hyprland.nix
       ./desktop/qt.nix
-      ./desktop/terminal.nix
     ];
 
+  programs.fish.enable = true;
+  users.users.moby.shell = pkgs.fish;
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -83,7 +84,7 @@
      vis
      wget
      git
-     
+     tmux   
    ];
 
   # Some programs need SUID wrappers, can be configured further or are

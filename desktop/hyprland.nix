@@ -26,6 +26,7 @@ environment.systemPackages = with pkgs; [
 	hyprlock
 	hyprcursor
 	bibata-cursors
+	foot
 	brightnessctl
 	pavucontrol
 	kdePackages.bluedevil
