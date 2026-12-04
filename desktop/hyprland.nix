@@ -1,17 +1,12 @@
 { config, pkgs, ... }:
 
 {
-
 programs.xwayland = {
 	enable = true;
 };
 programs.hyprland = {
 	enable = true;
 	withUWSM = false;
-};
-programs.waybar = {
-	enable = true;
-	systemd.target = "graphical-session.target";
 };
 
 security.polkit.enable = true;
@@ -24,6 +19,7 @@ environment.systemPackages = with pkgs; [
 	hyprlauncher
 	hyprpolkitagent
 	hyprlock
+	hypridle
 	hyprcursor
 	bibata-cursors
 	brightnessctl
