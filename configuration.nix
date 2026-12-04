@@ -10,6 +10,7 @@
       ./hardware-configuration.nix
       ./desktop/hyprland.nix
       ./desktop/qt.nix
+      ./desktop/apps.nix
     ];
 
   programs.fish.enable = true;
