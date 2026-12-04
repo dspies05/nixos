@@ -7,8 +7,14 @@ programs.xwayland = {
 };
 programs.hyprland = {
 	enable = true;
+	withUWSM = false;
 };
-services.hyprpolkiagent.enable = true;
+programs.waybar = {
+	enable = true;
+	systemd.target = "graphical-session.target";
+};
+
+security.polkit.enable = true;
 
 environment.systemPackages = with pkgs; [
 	hyprshutdown
@@ -24,7 +30,8 @@ environment.systemPackages = with pkgs; [
 	kdePackages.dolphin
 	wl-clipboard
 	grim
-	# xdg-desktop-portal-hyprland
+	xdg-desktop-portal-hyprland
 	];
+
 }
 
