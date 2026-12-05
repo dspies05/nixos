@@ -9,6 +9,8 @@ programs.hyprland = {
 	withUWSM = false;
 };
 
+services.power-profiles-daemon.enable = true;
+
 security.polkit.enable = true;
 
 hardware.bluetooth.enable = true;
@@ -23,6 +25,7 @@ environment.systemPackages = with pkgs; [
 	hyprcursor
 	bibata-cursors
 	brightnessctl
+	playerctl
 	waybar
 	mako
 	wl-clipboard
