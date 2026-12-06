@@ -70,7 +70,7 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
    users.users.moby = {
      isNormalUser = true;
-     extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
+     extraGroups = [ "wheel" "networkmanager" ]; # Enable ‘sudo’ for the user.
      packages = with pkgs; [
        tree
      ];
