@@ -10,7 +10,6 @@
 		libreoffice-qt
 		kdePackages.bluedevil
 		kdePackages.dolphin
-		swayimg
 		pavucontrol
 		librewolf
 	];
