@@ -8,7 +8,7 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      ./desktop/hyprland.nix
+      ./desktop/wm/hyprland.nix
       ./desktop/apps.nix
     ];
 
