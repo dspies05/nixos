@@ -11,7 +11,7 @@
 		kdePackages.bluedevil
 		kdePackages.dolphin
 		pavucontrol
-		firefox
+		librewolf
 	];
 	environment.sessionVariables = {
 		QT_QPA_PLATFORM = "wayland;xcb";
