@@ -29,7 +29,7 @@ environment.systemPackages = with pkgs; [
 	hyprlock
 	hypridle
 	hyprcursor
-	swayimg
+	hyprsunset
 	bibata-cursors
 	brightnessctl
 	playerctl
