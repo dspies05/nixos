@@ -8,12 +8,13 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      ./desktop/wm/hyprland.nix
-      ./desktop/apps.nix
+      ./de/wm/hyprland.nix
+      ./de/apps.nix
+      ./devel/c.nix
+      ./laptop/cfg.nix
     ];
 
-  programs.fish.enable = true;
-  users.users.moby.shell = pkgs.fish;
+
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -38,6 +39,11 @@
   #  useXkbConfig = true; # use xkb.options in tty.
    };
 
+
+	programs.fish.enable = true;
+	users.users.moby.shell = pkgs.fish;
+	environment.variables.EDITOR = "vis";
+
 	fonts.packages = with pkgs; [
 		font-awesome
 		nerd-fonts.jetbrains-mono
@@ -61,22 +67,17 @@
      pulse.enable = true;
    };
 
-  # Enable touchpad support (enabled default in most desktopManager).
-   services.libinput.enable = true;
-
   # Define a user account. Don't forget to set a password with ‘passwd’.
    users.users.moby = {
      isNormalUser = true;
      extraGroups = [ "wheel" "networkmanager" ]; # Enable ‘sudo’ for the user.
-     packages = with pkgs; [
-       tree
-     ];
    };
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      file # needed for vis themes
+     tree
      vis
      vim
      wget
@@ -87,9 +88,6 @@
      gcc
      gnumake
      pkg-config
-     bison
-     flex
-     bear
      clang-tools
    ];
 
