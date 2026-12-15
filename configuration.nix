@@ -38,6 +38,11 @@
   #  useXkbConfig = true; # use xkb.options in tty.
    };
 
+	fonts.packages = with pkgs; [
+		font-awesome
+		nerd-fonts.jetbrains-mono
+	];
+
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
 

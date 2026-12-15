@@ -11,7 +11,7 @@
 	environment.systemPackages = with pkgs; [
 		libreoffice-qt
 		kdePackages.bluedevil
-		kdePackages.dolphin
+		yazi
 		pavucontrol
 		librewolf
 		mpv
