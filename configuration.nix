@@ -85,10 +85,6 @@
      tmux
      man-pages
      man-pages-posix
-     gcc
-     gnumake
-     pkg-config
-     clang-tools
    ];
 
   # Some programs need SUID wrappers, can be configured further or are

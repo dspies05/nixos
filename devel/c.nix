@@ -6,5 +6,9 @@
 		bison
 		flex
 		bear
+		gcc
+		gnumake
+		pkg-config
+		clang-tools
 	];
 }
