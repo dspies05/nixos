@@ -78,6 +78,7 @@
    environment.systemPackages = with pkgs; [
      file # needed for vis themes
      tree
+     gnupg
      vis
      vim
      wget
